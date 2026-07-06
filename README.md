@@ -181,7 +181,7 @@ Contributions are welcome! Please feel free to submit pull requests or open issu
 
 For questions or feedback, please open an issue on the GitHub repository.
 
-🔗 LinkedIn: [https://www.linkedin.com/in/rahul-sahani-900aa1248](https://www.linkedin.com/in/rahul-sahani-900aa1248/)
+🔗 LinkedIn: [[(https://linkedin.com/in/ritik-kumar-951086244)](https://linkedin.com/in/ritik-kumar-951086244)]
 
 
 ## 🔮 Future Enhancements
